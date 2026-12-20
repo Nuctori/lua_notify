@@ -73,4 +73,4 @@ Lua 5.4 没有事件循环，且 Lua state **非线程安全**——notify 后�
 
 ## License
 
-MIT
+MITNC-1.0

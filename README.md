@@ -87,4 +87,4 @@ events in a queue inside the watcher and lets Lua pull with `poll()` /
 
 ## License
 
-MIT
+MITNC-1.0

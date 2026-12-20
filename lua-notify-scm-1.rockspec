@@ -10,7 +10,7 @@ description = {
              "(FSEvents) and Windows (ReadDirectoryChangesW). Events are " ..
              "accumulated in a queue and pulled with watcher:poll() / " ..
              "poll_wait() — Lua-safe (no cross-thread Lua calls).",
-  license = "MIT",
+  license = "LicenseRef-MITNC-1.0",
   homepage = "https://github.com/Nuctori/lua_notify",
 }
 dependencies = {

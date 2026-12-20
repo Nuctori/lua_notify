@@ -3,7 +3,7 @@ name = "lua_notify"
 version = "0.1.0"
 edition = "2021"
 description = "Lua bindings for notify (cross-platform file system notifications)"
-license = "MIT"
+license-file = "LICENSE"
 repository = "https://github.com/Nuctori/lua_notify"
 
 [lib]
